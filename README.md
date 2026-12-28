@@ -1,13 +1,13 @@
-# Veil: a mini clinical data platform
+# Crowd: a mini clinical data platform
 
-Veil turns a folder of raw patient CSV files into one clean, private dataset, then lets a researcher count patients without ever being able to see one.
+Crowd turns a folder of raw patient CSV files into one clean, private dataset, then lets a researcher count patients without ever being able to see one.
 
 **Research question.** How many patients aged 18 or over when they started metformin, with type 2 diabetes, had at least one HbA1c above 5.7% after their first metformin date?
 
 **Answer: 66 patients.** Three computations agree: SQL on the clean data, SQL on the private data with shifted dates, and a separate pure Python recount of the raw files.
 
 - [DESIGN.md](DESIGN.md) ([PDF](docs/DESIGN.pdf)): one page on the design, its limits, what was left out, and the AI log
-- [docs/veil-demo.mp4](docs/veil-demo.mp4): short captioned demo
+- [docs/crowd-demo.mp4](docs/crowd-demo.mp4): short captioned demo
 
 ## Setup
 
@@ -51,7 +51,7 @@ Then open http://127.0.0.1:8000. It is in English and French.
 python -m api --with-ai
 ```
 
-The first run downloads the model (`llama3.2:3b`, about 2 GB) to that computer. It is never stored in this repository. Set `VEIL_AI_MODEL` to use another one. The AI does one thing: it translates everyday words the dictionary does not know. "Fragile bones" becomes a button for osteoporosis, and "medicine for cholesterol" a button for the statins. It picks a drug family, and the drugs of each family come from a fixed list (`api/reference/drug_families.csv`). It can be wrong, so nothing is used until the researcher clicks. It never counts, never changes data and never sees a patient. Without Ollama, everything else works the same.
+The first run downloads the model (`llama3.2:3b`, about 2 GB) to that computer. It is never stored in this repository. Set `CROWD_AI_MODEL` to use another one. The AI does one thing: it translates everyday words the dictionary does not know. "Fragile bones" becomes a button for osteoporosis, and "medicine for cholesterol" a button for the statins. It picks a drug family, and the drugs of each family come from a fixed list (`api/reference/drug_families.csv`). It can be wrong, so nothing is used until the researcher clicks. It never counts, never changes data and never sees a patient. Without Ollama, everything else works the same.
 
 **3. The bad inputs, in the terminal** (after step 1)
 

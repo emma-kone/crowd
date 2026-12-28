@@ -13,7 +13,7 @@ from api.phrase import is_negation, names_medicine, understand
 from pipeline.cohort import Criterion, Diagnosis, Drug, Lab
 
 URL = "http://127.0.0.1:11434/api"
-MODEL = os.environ.get("VEIL_AI_MODEL", "llama3.2:3b")
+MODEL = os.environ.get("CROWD_AI_MODEL", "llama3.2:3b")
 
 TRANSLATE = (
     "A researcher describes patients in everyday words, in any language. Translate the health problem or treatment they "

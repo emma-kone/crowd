@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState } from 'react'
 import { countPatients } from '../services/api'
 import type { Criterion } from '../types/api'
 
-const STORAGE_KEY = 'veil-groups'
+const STORAGE_KEY = 'crowd-groups'
 const SMALL_GROUP = 10
 
 export interface Group {

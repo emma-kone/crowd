@@ -16,7 +16,7 @@ def main(arguments: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="python -m pipeline", description="Turn raw patient CSV files into one clean, private dataset.")
     parser.add_argument("--data", type=Path, required=True, help="folder with patients.csv, conditions.csv, medications.csv and observations.csv")
     parser.add_argument("--out", type=Path, default=ROOT / "out", help="where to write the private dataset and the report (default: out)")
-    parser.add_argument("--key-file", type=Path, default=ROOT / ".secret" / "veil.key", help="secret key for the made-up IDs, created on the first run")
+    parser.add_argument("--key-file", type=Path, default=ROOT / ".secret" / "crowd.key", help="secret key for the made-up IDs, created on the first run")
     options = parser.parse_args(arguments)
 
     start = time.perf_counter()

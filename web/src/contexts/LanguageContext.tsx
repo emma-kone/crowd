@@ -10,7 +10,7 @@ interface LanguageValue {
 }
 
 const LanguageContext = createContext<LanguageValue | null>(null)
-const STORAGE_KEY = 'veil-language'
+const STORAGE_KEY = 'crowd-language'
 
 const firstLanguage = (): Language =>
   (localStorage.getItem(STORAGE_KEY) ?? navigator.language).startsWith('fr') ? 'fr' : 'en'

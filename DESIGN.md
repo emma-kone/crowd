@@ -1,4 +1,4 @@
-# Veil: design, limits and AI log
+# Crowd: design, limits and AI log
 
 **Question:** adults starting metformin, with type 2 diabetes and an HbA1c above 5.7% on a later day. **Answer: 66 patients.** SQL, SQL on shifted dates and a separate Python recount agree. Each step leaves 382 patients (diabetes), 215 (metformin), 66 (HbA1c). The adult step removes fewer than 10, so it stays hidden. Same-day tests do not count.
 
@@ -8,7 +8,7 @@ One command checks each line, cleans dates, drugs and units, replaces identities
 **Privacy.** The API returns totals only. Answers from 0 to 9 get the same refusal. Gaps under 10 between steps are hidden, and choices held by fewer than 10 patients are refused everywhere, because "common or rare" minus "common" reveals the rare group.
 
 ## Several queries that together reveal one person
-"Women over 50" minus "women over 51" can isolate one person, although each answer is allowed. Today Veil blocks this inside one question and across data updates, **not across different questions**. I would add, in this order: (1) named accounts and a permanent log of answered questions; (2) refusal when a new group differs from an already answered one by 1 to 9 patients, checked on the private rows; (3) fixed age bands instead of any age; (4) a small random error, the same each time a question is repeated, with a limited budget per researcher (differential privacy). Step 2 alone is not enough: three or more questions can be combined, and a refusal is itself a hint. That is why step 4 matters.
+"Women over 50" minus "women over 51" can isolate one person, although each answer is allowed. Today Crowd blocks this inside one question and across data updates, **not across different questions**. I would add, in this order: (1) named accounts and a permanent log of answered questions; (2) refusal when a new group differs from an already answered one by 1 to 9 patients, checked on the private rows; (3) fixed age bands instead of any age; (4) a small random error, the same each time a question is repeated, with a limited budget per researcher (differential privacy). Step 2 alone is not enough: three or more questions can be combined, and a refusal is itself a hint. That is why step 4 matters.
 
 ## My own features
 **A gate against leaks.** Removing the name column is not enough when a name is typed in a drug field. The gate looks for every real name, address and ID in every output, and blocks publication. **Followed groups.** A researcher picks groups to watch, and a change shows only once it covers 10 patients. The idea came from asking what a researcher does after the first answer: new data arrives, and comparing yesterday's total with today's would expose the newcomer.

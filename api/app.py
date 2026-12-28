@@ -41,7 +41,7 @@ def create_app(output: Path) -> FastAPI:
     """App serving the private dataset found in `output` (the folder written by the pipeline)."""
     dataset = Dataset(output / DATABASE)
     report = json.loads((output / "report.json").read_text(encoding="utf-8"))
-    app = FastAPI(title="Veil", description="Counts patients without ever showing one.")
+    app = FastAPI(title="Crowd", description="Counts patients without ever showing one.")
 
     @app.exception_handler(QuestionError)
     def explain(_: Request, problem: QuestionError) -> JSONResponse:

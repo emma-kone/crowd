@@ -1,1 +1,1 @@
-"""Veil: turns raw patient CSV files into one clean, private, queryable dataset."""
+"""Crowd: turns raw patient CSV files into one clean, private, queryable dataset."""
