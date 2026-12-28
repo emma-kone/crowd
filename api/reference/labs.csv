@@ -1,0 +1,110 @@
+code|en|fr|synonyms
+4548-4|HbA1c|HbA1c|hemoglobin A1c, A1c, glycated hemoglobin, hémoglobine glyquée, hémoglobine glycquée
+8480-6|Systolic blood pressure|Tension systolique|systolic, blood pressure, pression artérielle, tension artérielle, systolique
+8462-4|Diastolic blood pressure|Tension diastolique|diastolic, diastolique
+39156-5|Body mass index|Indice de masse corporelle|BMI, IMC
+29463-7|Weight|Poids|body weight
+8302-2|Height|Taille|body height
+8867-4|Heart rate|Fréquence cardiaque|pulse, pouls
+9279-1|Breathing rate|Fréquence respiratoire|respiratory rate
+8310-5|Body temperature|Température|fever, fièvre, temperature
+72514-3|Pain score (0 to 10)|Score de douleur (0 à 10)|pain severity, douleur
+2339-0|Blood glucose|Glycémie|glucose, blood sugar, sugar level
+2345-7|Serum glucose|Glucose sérique|glucose, blood sugar
+2093-3|Total cholesterol|Cholestérol total|cholesterol, cholestérol
+18262-6|LDL cholesterol|Cholestérol LDL|LDL, bad cholesterol, mauvais cholestérol
+2085-9|HDL cholesterol|Cholestérol HDL|HDL, good cholesterol, bon cholestérol
+2571-8|Triglycerides|Triglycérides|
+38483-4|Blood creatinine|Créatinine sanguine|creatinine, créatinine
+2160-0|Serum creatinine|Créatinine sérique|creatinine, créatinine
+33914-3|Kidney filtration rate (eGFR)|Débit de filtration rénale (DFG)|eGFR, GFR, DFG, glomerular filtration
+14959-1|Urine albumin/creatinine ratio|Rapport albumine/créatinine urinaire|microalbumin
+6299-2|Blood urea nitrogen|Azote uréique sanguin|BUN, urea, urée
+3094-0|Serum urea nitrogen|Azote uréique sérique|BUN, urea, urée
+6298-4|Blood potassium|Potassium sanguin|potassium
+2823-3|Serum potassium|Potassium sérique|potassium
+2947-0|Blood sodium|Sodium sanguin|sodium
+2951-2|Serum sodium|Sodium sérique|sodium
+2069-3|Blood chloride|Chlorure sanguin|chloride, chlore
+2075-0|Serum chloride|Chlorure sérique|chloride, chlore
+20565-8|Blood carbon dioxide|CO₂ sanguin|CO2, bicarbonate
+2028-9|Serum carbon dioxide|CO₂ sérique|CO2, bicarbonate
+49765-1|Blood calcium|Calcium sanguin|
+17861-6|Serum calcium|Calcium sérique|
+19123-9|Magnesium|Magnésium|
+718-7|Hemoglobin|Hémoglobine|haemoglobin
+4544-3|Hematocrit (automated)|Hématocrite (automatisé)|
+20570-8|Hematocrit|Hématocrite|
+6690-2|White blood cells|Globules blancs|leukocytes, WBC, leucocytes
+26464-8|White blood cells (elevated)|Globules blancs (élevés)|WBC
+789-8|Red blood cells|Globules rouges|erythrocytes, RBC, érythrocytes
+26453-1|Red blood cells (panel)|Globules rouges (bilan)|RBC
+777-3|Platelets|Plaquettes|platelet count
+26515-7|Platelets (panel)|Plaquettes (bilan)|
+785-6|Hemoglobin per red cell (MCH)|Hémoglobine par globule (TCMH)|MCH, TCMH
+786-4|Red cell hemoglobin concentration (MCHC)|Concentration en hémoglobine des globules (CCMH)|MCHC, CCMH
+787-2|Red cell volume (MCV)|Volume des globules rouges (VGM)|MCV, VGM
+30428-7|Red cell volume (panel)|Volume des globules rouges (bilan)|MCV, VGM
+21000-5|Red cell size variation (volume)|Variation de taille des globules (volume)|RDW
+788-0|Red cell size variation (ratio)|Variation de taille des globules (ratio)|RDW
+30385-9|Red cell size variation (panel)|Variation de taille des globules (bilan)|RDW
+32623-1|Platelet volume|Volume plaquettaire|MPV
+32207-3|Platelet size variation|Variation de taille des plaquettes|PDW
+1751-7|Albumin|Albumine|
+2885-2|Total protein|Protéines totales|protein, protéine
+10834-0|Globulin|Globuline|
+1975-2|Total bilirubin|Bilirubine totale|bilirubin, bilirubine
+42719-5|Total bilirubin (elevated)|Bilirubine totale (élevée)|bilirubin, bilirubine
+1742-6|ALT (liver enzyme)|ALAT (enzyme du foie)|alanine aminotransferase, liver, foie, SGPT
+1920-8|AST (liver enzyme)|ASAT (enzyme du foie)|aspartate aminotransferase, liver, foie, SGOT
+6768-6|Alkaline phosphatase|Phosphatase alcaline|ALP, PAL
+33037-3|Anion gap|Trou anionique|
+2276-4|Ferritin|Ferritine|iron stores
+2498-4|Serum iron|Fer sérique|
+2502-3|Iron saturation|Saturation en fer|
+2500-7|Iron-binding capacity|Capacité de fixation du fer|TIBC
+33762-6|NT-proBNP (heart strain)|NT-proBNP (effort du cœur)|BNP
+89579-7|Troponin I|Troponine I|
+10230-1|Left ventricular ejection fraction|Fraction d’éjection du ventricule gauche|LVEF, FEVG, ejection fraction
+19926-5|Lung function (FEV1/FVC)|Fonction pulmonaire (VEMS/CVF)|spirometry, spirométrie
+2708-6|Arterial oxygen saturation|Saturation en oxygène|oxygen, SpO2, oxygène
+2857-1|Prostate-specific antigen (PSA)|Antigène prostatique (PSA)|PSA
+38265-5|Bone density (T-score)|Densité osseuse (T-score)|DXA
+72106-8|Memory test score (MMSE)|Score de mémoire (MMSE)|MMSE, mini-mental
+3016-3|Thyroid hormone TSH|Hormone thyroïdienne TSH|TSH, thyrotropin
+3024-7|Free T4|T4 libre|thyroxine
+QALY|Quality-adjusted life years|Années de vie pondérées par la qualité|QALY
+QOLS|Quality of life score|Score de qualité de vie|QOLS
+DALY|Disability-adjusted life years|Années de vie perdues ou avec handicap|DALY
+74006-8|Weight lost during dialysis|Poids perdu pendant la dialyse|dialysis, dialyse
+59576-9|BMI percentile (children)|Percentile d’IMC (enfants)|
+9843-4|Head circumference|Tour de tête|
+77606-2|Weight-for-length percentile|Percentile poids pour taille|
+5792-7|Urine glucose|Glucose urinaire|
+20505-4|Urine bilirubin|Bilirubine urinaire|
+5811-5|Urine specific gravity|Densité urinaire|
+5803-2|Urine pH|pH urinaire|
+5797-6|Urine ketones|Cétones urinaires|
+5804-0|Urine protein|Protéines urinaires|
+57905-2|Blood in stool|Sang dans les selles|FIT
+33756-8|Polyp size|Taille du polype|
+33728-7|Tumor size|Taille de la tumeur|
+46240-8|Number of visits and stays|Nombre de visites et séjours|hospitalizations, hospitalisations
+6206-7|Peanut allergy test|Test d’allergie à l’arachide|allergy, IgE
+6248-9|Soybean allergy test|Test d’allergie au soja|allergy, IgE
+7258-7|Cow milk allergy test|Test d’allergie au lait|allergy, IgE
+6095-4|House dust mite allergy test|Test d’allergie aux acariens|allergy, IgE
+6082-2|Codfish allergy test|Test d’allergie au cabillaud|allergy, IgE
+6106-9|Egg white allergy test|Test d’allergie au blanc d’œuf|allergy, IgE
+6085-5|Ragweed allergy test|Test d’allergie à l’ambroisie|allergy, IgE
+6158-0|Latex allergy test|Test d’allergie au latex|allergy, IgE
+6075-6|Mold allergy test|Test d’allergie aux moisissures|allergy, IgE
+6246-3|Shrimp allergy test|Test d’allergie aux crevettes|allergy, IgE
+6833-8|Cat allergy test|Test d’allergie au chat|allergy, IgE
+6276-0|Wheat allergy test|Test d’allergie au blé|allergy, IgE
+6844-5|Honey bee allergy test|Test d’allergie à l’abeille|allergy, IgE
+6189-5|Oak allergy test|Test d’allergie au chêne|allergy, IgE
+6273-7|Walnut allergy test|Test d’allergie à la noix|allergy, IgE
+85352-3|Lymph nodes with isolated tumor cells|Ganglions avec cellules tumorales isolées|
+85343-2|Lymph nodes with macrometastases|Ganglions avec macrométastases|
+85344-0|Lymph nodes with micrometastases|Ganglions avec micrométastases|
