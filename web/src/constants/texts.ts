@@ -101,6 +101,7 @@ const en = {
     thinking: 'The local AI is thinking…',
     suggests: 'The local AI suggests:',
     others: (count: number) => ` or ${count} others`,
+    accepted: (names: string, words: string) => `Added: ${names}. Your words were: ${words}. Check that nothing is missing.`,
   },
   cleaning: {
     title: 'What happened to the data we received?',
@@ -273,6 +274,7 @@ const fr: Texts = {
     thinking: 'L’IA locale réfléchit…',
     suggests: 'L’IA locale propose :',
     others: (count: number) => ` ou ${count} autres`,
+    accepted: (names: string, words: string) => `Ajouté : ${names}. Vos mots étaient : ${words}. Vérifiez qu’il ne manque rien.`,
   },
   cleaning: {
     title: 'Que sont devenues les données reçues ?',

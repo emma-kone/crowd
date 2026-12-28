@@ -19,6 +19,7 @@ export function PhraseForm({ catalog, onUnderstood, onSuggestion }: Props) {
   const [failed, setFailed] = useState(false)
   /** Null while the local AI is thinking. */
   const [suggestions, setSuggestions] = useState<Criterion[] | null>([])
+  const [accepted, setAccepted] = useState<Criterion[]>([])
   const lastSearch = useRef(0)
 
   const submit = async (event: FormEvent) => {
@@ -27,6 +28,7 @@ export function PhraseForm({ catalog, onUnderstood, onSuggestion }: Props) {
     try {
       const read = await readPhrase(text)
       setPhrase(read)
+      setAccepted([])
       setFailed(false)
       if (read.criteria.length) onUnderstood(read.criteria)
       void askAssistant(read.not_understood)
@@ -57,7 +59,7 @@ export function PhraseForm({ catalog, onUnderstood, onSuggestion }: Props) {
       : describe(criterion, catalog, t, language)
   const warnings = phrase
     ? [
-        phrase.not_understood.length > 0 && t.search.ignored(phrase.not_understood.map((words) => `“${words}”`).join(', ')),
+        phrase.not_understood.length > 0 && !accepted.length && t.search.ignored(phrase.not_understood.map((words) => `“${words}”`).join(', ')),
         phrase.too_rare.length > 0 && t.search.tooRare(phrase.too_rare.map(nameOf).join(', ')),
         phrase.threshold_guessed && t.search.guessed,
       ].filter((warning) => warning !== false)
@@ -84,6 +86,11 @@ export function PhraseForm({ catalog, onUnderstood, onSuggestion }: Props) {
         {!failed && warnings.map((warning) => (
           <p key={warning} className="mt-2 rounded-lg border border-stop bg-[#fff4f1] px-3 py-2">{warning}</p>
         ))}
+        {!failed && accepted.length > 0 && (
+          <p className="mt-2 rounded-lg border border-line bg-white px-3 py-2">
+            {t.assistant.accepted(accepted.map(shortName).join(', '), phrase!.not_understood.map((words) => `“${words}”`).join(', '))}
+          </p>
+        )}
         {suggestions === null && <p className="mt-2 text-soft">{t.assistant.thinking}</p>}
         {!!suggestions?.length && (
           <div className="mt-2 flex flex-wrap items-center gap-2">
@@ -93,6 +100,7 @@ export function PhraseForm({ catalog, onUnderstood, onSuggestion }: Props) {
                 key={JSON.stringify(suggestion)} look="outline" icon={Plus}
                 onClick={() => {
                   onSuggestion(suggestion)
+                  setAccepted([...accepted, suggestion])
                   setSuggestions(suggestions.filter((other) => other !== suggestion))
                 }}
               >
