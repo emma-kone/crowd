@@ -7,7 +7,7 @@ Crowd turns a folder of raw patient CSV files into one clean, private dataset, t
 **Answer: 66 patients.** Three computations agree: SQL on the clean data, SQL on the private data with shifted dates, and a separate pure Python recount of the raw files.
 
 - [DESIGN.md](DESIGN.md) ([PDF](docs/DESIGN.pdf)): one page on the design, its limits, what was left out, and the AI log
-- [docs/crowd-demo.mp4](docs/crowd-demo.mp4): short captioned demo
+- [docs/crowd-demo.mp4](docs/crowd-demo.mp4): short demo with captions and an AI voice ([elevenlabs.io](https://elevenlabs.io))
 
 ## Setup
 

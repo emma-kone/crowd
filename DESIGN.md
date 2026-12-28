@@ -1,5 +1,7 @@
 # Crowd: design, limits and AI log
 
+**Solution:** Crowd turns raw patient files into a clean, private dataset. A researcher asks a question and gets a number, never a person.
+
 **Question:** adults starting metformin, with type 2 diabetes and an HbA1c above 5.7% on a later day. **Answer: 66 patients.** SQL, SQL on shifted dates and a separate Python recount agree. Each step leaves 382 patients (diabetes), 215 (metformin), 66 (HbA1c). The adult step removes fewer than 10, so it stays hidden. Same-day tests do not count.
 
 ## Design
